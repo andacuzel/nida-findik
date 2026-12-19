@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andacuzel.github.io/nida-findik/sitemap.xml
